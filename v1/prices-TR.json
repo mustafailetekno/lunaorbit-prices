@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "feedVersion": "2026-12-08-sample",
-  "generatedAt": "2026-12-08T06:30:00Z",
+  "feedVersion": "2026-12-08b-sample",
+  "generatedAt": "2026-12-08T08:00:00Z",
   "region": "TR",
   "currency": "TRY",
   "isSample": true,
@@ -63,10 +63,31 @@
     }
   ],
   "banks": [
-    { "id": "enpara", "name": "Enpara" },
-    { "id": "on", "name": "ON" },
     { "id": "akbank", "name": "Akbank" },
-    { "id": "garanti", "name": "Garanti BBVA" }
+    { "id": "albaraka", "name": "Albaraka Türk" },
+    { "id": "alternatifbank", "name": "Alternatif Bank" },
+    { "id": "burgan", "name": "Burgan Bank" },
+    { "id": "denizbank", "name": "DenizBank" },
+    { "id": "emlak-katilim", "name": "Emlak Katılım" },
+    { "id": "enpara", "name": "Enpara.com" },
+    { "id": "fibabanka", "name": "Fibabanka" },
+    { "id": "garanti", "name": "Garanti BBVA" },
+    { "id": "halkbank", "name": "Halkbank" },
+    { "id": "hsbc", "name": "HSBC" },
+    { "id": "ing", "name": "ING" },
+    { "id": "isbank", "name": "İş Bankası" },
+    { "id": "kuveyt-turk", "name": "Kuveyt Türk" },
+    { "id": "odeabank", "name": "Odeabank" },
+    { "id": "on", "name": "ON Dijital (Burgan Bank)" },
+    { "id": "qnb", "name": "QNB" },
+    { "id": "sekerbank", "name": "Şekerbank" },
+    { "id": "teb", "name": "TEB" },
+    { "id": "turkiye-finans", "name": "Türkiye Finans" },
+    { "id": "vakifbank", "name": "VakıfBank" },
+    { "id": "vakif-katilim", "name": "Vakıf Katılım" },
+    { "id": "yapikredi", "name": "Yapı Kredi" },
+    { "id": "ziraat", "name": "Ziraat Bankası" },
+    { "id": "ziraat-katilim", "name": "Ziraat Katılım" }
   ],
   "campaigns": []
 }
