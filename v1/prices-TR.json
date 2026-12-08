@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "feedVersion": "2026-12-03-sample",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "region": "TR",
+  "currency": "TRY",
+  "isSample": true,
+  "services": [
+    {
+      "id": "netflix", "name": "Netflix", "category": "video",
+      "plans": [
+        { "id": "netflix-basic", "name": "Basic", "cycle": "monthly", "prices": { "web": 259.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.netflix.com/tr/" },
+        { "id": "netflix-standard", "name": "Standard", "cycle": "monthly", "prices": { "web": 389.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.netflix.com/tr/" },
+        { "id": "netflix-premium", "name": "Premium", "cycle": "monthly", "prices": { "web": 499.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.netflix.com/tr/" }
+      ]
+    },
+    {
+      "id": "spotify", "name": "Spotify", "category": "music",
+      "plans": [
+        { "id": "spotify-individual", "name": "Individual", "cycle": "monthly", "prices": { "web": 115 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.spotify.com/tr/premium/" }
+      ]
+    },
+    {
+      "id": "youtube-premium", "name": "YouTube Premium", "category": "video",
+      "plans": [
+        { "id": "youtube-premium-individual", "name": "Individual", "cycle": "monthly", "prices": { "web": 119.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.youtube.com/premium" },
+        { "id": "youtube-premium-family", "name": "Family", "cycle": "monthly", "prices": { "web": 239.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.youtube.com/premium" },
+        { "id": "youtube-premium-student", "name": "Student", "cycle": "monthly", "prices": { "web": 79.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.youtube.com/premium" },
+        { "id": "youtube-premium-lite", "name": "Lite", "cycle": "monthly", "prices": { "web": 79.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.youtube.com/premium" }
+      ]
+    },
+    {
+      "id": "icloud-plus", "name": "iCloud+", "category": "cloud",
+      "plans": [
+        { "id": "icloud-50gb", "name": "50 GB", "cycle": "monthly", "prices": { "appStore": 49.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/icloud/" },
+        { "id": "icloud-200gb", "name": "200 GB", "cycle": "monthly", "prices": { "appStore": 169.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/icloud/" },
+        { "id": "icloud-2tb", "name": "2 TB", "cycle": "monthly", "prices": { "appStore": 549.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/icloud/" },
+        { "id": "icloud-6tb", "name": "6 TB", "cycle": "monthly", "prices": { "appStore": 1699.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/icloud/" },
+        { "id": "icloud-12tb", "name": "12 TB", "cycle": "monthly", "prices": { "appStore": 3399.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/icloud/" }
+      ]
+    },
+    {
+      "id": "apple-music", "name": "Apple Music", "category": "music",
+      "plans": [
+        { "id": "apple-music-student", "name": "Student", "cycle": "monthly", "prices": { "appStore": 49.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/apple-music/" },
+        { "id": "apple-music-individual", "name": "Individual", "cycle": "monthly", "prices": { "appStore": 89.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/apple-music/" },
+        { "id": "apple-music-family", "name": "Family", "cycle": "monthly", "prices": { "appStore": 149.99 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.apple.com/tr/apple-music/" }
+      ]
+    },
+    {
+      "id": "amazon-prime", "name": "Amazon Prime", "category": "shopping",
+      "plans": [
+        { "id": "amazon-prime-monthly", "name": "Prime", "cycle": "monthly", "prices": { "web": 69.90 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.amazon.com.tr/prime" }
+      ]
+    },
+    {
+      "id": "disney-plus", "name": "Disney+", "category": "video",
+      "plans": [
+        { "id": "disney-plus-ads", "name": "With ads", "cycle": "monthly", "prices": { "web": 249.90 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.disneyplus.com/tr-tr" },
+        { "id": "disney-plus-no-ads", "name": "No ads", "cycle": "monthly", "prices": { "web": 449.90 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.disneyplus.com/tr-tr" },
+        { "id": "disney-plus-no-ads-yearly", "name": "No ads (yearly)", "cycle": "yearly", "prices": { "web": 4499 }, "verifiedAt": "2026-12-03", "sourceUrl": "https://www.disneyplus.com/tr-tr" }
+      ]
+    }
+  ],
+  "banks": [
+    { "id": "enpara", "name": "Enpara" },
+    { "id": "on", "name": "ON" },
+    { "id": "akbank", "name": "Akbank" },
+    { "id": "garanti", "name": "Garanti BBVA" }
+  ],
+  "campaigns": []
+}
