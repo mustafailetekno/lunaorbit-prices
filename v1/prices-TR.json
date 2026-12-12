@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "feedVersion": "2026-12-11-turkcell-spotify",
-  "generatedAt": "2026-12-11T12:00:00Z",
+  "feedVersion": "2026-12-12b-verified",
+  "generatedAt": "2026-12-12T20:00:00Z",
   "region": "TR",
   "currency": "TRY",
-  "isSample": true,
+  "isSample": false,
   "services": [
     {
       "id": "netflix",
@@ -18,8 +18,8 @@
           "prices": {
             "web": 259.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.netflix.com/tr/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://help.netflix.com/tr/node/24926"
         },
         {
           "id": "netflix-standard",
@@ -28,8 +28,8 @@
           "prices": {
             "web": 389.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.netflix.com/tr/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://help.netflix.com/tr/node/24926"
         },
         {
           "id": "netflix-premium",
@@ -38,8 +38,8 @@
           "prices": {
             "web": 499.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.netflix.com/tr/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://help.netflix.com/tr/node/24926"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "plans": [
         {
           "id": "spotify-individual",
-          "name": "Premium Bireysel",
+          "name": "Individual",
           "cycle": "monthly",
           "prices": {
             "web": 115
@@ -60,7 +60,7 @@
         },
         {
           "id": "spotify-duo",
-          "name": "Premium Duo",
+          "name": "Duo",
           "cycle": "monthly",
           "prices": {
             "web": 159
@@ -70,7 +70,7 @@
         },
         {
           "id": "spotify-family",
-          "name": "Premium Aile",
+          "name": "Family",
           "cycle": "monthly",
           "prices": {
             "web": 199
@@ -80,7 +80,7 @@
         },
         {
           "id": "spotify-student",
-          "name": "Premium Öğrenci",
+          "name": "Student",
           "cycle": "monthly",
           "prices": {
             "web": 60
@@ -100,20 +100,32 @@
           "name": "Individual",
           "cycle": "monthly",
           "prices": {
-            "web": 119.99
+            "web": 119.99,
+            "appStore": 159.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.youtube.com/premium"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.youtube.com/premium?gl=TR&hl=tr"
+        },
+        {
+          "id": "youtube-premium-individual-yearly",
+          "name": "Individual",
+          "cycle": "yearly",
+          "prices": {
+            "web": 1199.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.youtube.com/premium?gl=TR&hl=tr"
         },
         {
           "id": "youtube-premium-family",
           "name": "Family",
           "cycle": "monthly",
           "prices": {
-            "web": 239.99
+            "web": 239.99,
+            "appStore": 319.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.youtube.com/premium"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.youtube.com/premium/family?gl=TR&hl=tr"
         },
         {
           "id": "youtube-premium-student",
@@ -122,8 +134,8 @@
           "prices": {
             "web": 79.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.youtube.com/premium"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.youtube.com/premium/student?gl=TR&hl=tr"
         },
         {
           "id": "youtube-premium-lite",
@@ -132,9 +144,13 @@
           "prices": {
             "web": 79.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.youtube.com/premium"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.youtube.com/premium?gl=TR&hl=tr"
         }
+      ],
+      "aliases": [
+        "YouTube",
+        "YouTube Music"
       ]
     },
     {
@@ -149,8 +165,8 @@
           "prices": {
             "appStore": 49.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.apple.com/tr/icloud/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://support.apple.com/tr-tr/108047"
         },
         {
           "id": "icloud-200gb",
@@ -159,8 +175,8 @@
           "prices": {
             "appStore": 169.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.apple.com/tr/icloud/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://support.apple.com/tr-tr/108047"
         },
         {
           "id": "icloud-2tb",
@@ -169,8 +185,8 @@
           "prices": {
             "appStore": 549.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.apple.com/tr/icloud/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://support.apple.com/tr-tr/108047"
         },
         {
           "id": "icloud-6tb",
@@ -179,8 +195,8 @@
           "prices": {
             "appStore": 1699.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.apple.com/tr/icloud/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://support.apple.com/tr-tr/108047"
         },
         {
           "id": "icloud-12tb",
@@ -189,9 +205,14 @@
           "prices": {
             "appStore": 3399.99
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.apple.com/tr/icloud/"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://support.apple.com/tr-tr/108047"
         }
+      ],
+      "aliases": [
+        "iCloud",
+        "iCloud+",
+        "Apple TV"
       ]
     },
     {
@@ -206,7 +227,7 @@
           "prices": {
             "appStore": 49.99
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.apple.com/tr/apple-music/"
         },
         {
@@ -216,7 +237,7 @@
           "prices": {
             "appStore": 89.99
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.apple.com/tr/apple-music/"
         },
         {
@@ -226,7 +247,7 @@
           "prices": {
             "appStore": 149.99
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.apple.com/tr/apple-music/"
         }
       ]
@@ -241,11 +262,15 @@
           "name": "Prime",
           "cycle": "monthly",
           "prices": {
-            "web": 69.9
+            "web": 99.9
           },
-          "verifiedAt": "2026-12-03",
-          "sourceUrl": "https://www.amazon.com.tr/prime"
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.primevideo.com/-/tr/offers/nonprimehomepage"
         }
+      ],
+      "aliases": [
+        "Prime Video",
+        "Amazon Prime Video"
       ]
     },
     {
@@ -260,7 +285,7 @@
           "prices": {
             "web": 249.9
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.disneyplus.com/tr-tr"
         },
         {
@@ -270,7 +295,7 @@
           "prices": {
             "web": 449.9
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.disneyplus.com/tr-tr"
         },
         {
@@ -280,8 +305,631 @@
           "prices": {
             "web": 4499
           },
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "sourceUrl": "https://www.disneyplus.com/tr-tr"
+        }
+      ]
+    },
+    {
+      "id": "hbo-max",
+      "name": "HBO Max",
+      "category": "video",
+      "aliases": [
+        "Max",
+        "HBO",
+        "BluTV"
+      ],
+      "plans": [
+        {
+          "id": "hbo-max-basic-ads",
+          "name": "Basic with ads",
+          "cycle": "monthly",
+          "prices": {
+            "web": 199.9
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.hbomax.com/tr/tr"
+        },
+        {
+          "id": "hbo-max-standard",
+          "name": "Standard",
+          "cycle": "monthly",
+          "prices": {
+            "web": 259.9,
+            "appStore": 259.9
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.hbomax.com/tr/tr"
+        },
+        {
+          "id": "hbo-max-standard-yearly",
+          "name": "Standard",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 2599.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1666653815"
+        },
+        {
+          "id": "hbo-max-premium",
+          "name": "Premium",
+          "cycle": "monthly",
+          "prices": {
+            "web": 349.9,
+            "appStore": 349.9
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.hbomax.com/tr/tr"
+        },
+        {
+          "id": "hbo-max-premium-yearly",
+          "name": "Premium",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 3549.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1666653815"
+        }
+      ]
+    },
+    {
+      "id": "mubi",
+      "name": "MUBI",
+      "category": "video",
+      "plans": [
+        {
+          "id": "mubi-classic",
+          "name": "Classic",
+          "cycle": "monthly",
+          "prices": {
+            "web": 229,
+            "appStore": 229
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://mubi.com/tr/tr/memberships"
+        },
+        {
+          "id": "mubi-classic-yearly",
+          "name": "Classic",
+          "cycle": "yearly",
+          "prices": {
+            "web": 1980,
+            "appStore": 1979.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://mubi.com/tr/tr/memberships"
+        }
+      ]
+    },
+    {
+      "id": "gain",
+      "name": "GAİN",
+      "category": "video",
+      "aliases": [
+        "Gain"
+      ],
+      "plans": [
+        {
+          "id": "gain-monthly",
+          "name": "Monthly",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 249
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1516180910"
+        }
+      ]
+    },
+    {
+      "id": "tod",
+      "name": "TOD",
+      "category": "video",
+      "aliases": [
+        "TOD by beIN",
+        "beIN",
+        "TOD TV"
+      ],
+      "plans": [
+        {
+          "id": "tod-mobile",
+          "name": "Mobile",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 499.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1585841527"
+        },
+        {
+          "id": "tod-mobile-yearly",
+          "name": "Mobile",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 4999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1585841527"
+        },
+        {
+          "id": "tod-4k",
+          "name": "4K/HDR",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 1499.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1585841527"
+        },
+        {
+          "id": "tod-4k-yearly",
+          "name": "4K/HDR",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 14999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1585841527"
+        }
+      ]
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "category": "music",
+      "plans": [
+        {
+          "id": "deezer-individual",
+          "name": "Individual",
+          "cycle": "monthly",
+          "prices": {
+            "web": 59.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.deezer.com/tr/offers"
+        },
+        {
+          "id": "deezer-individual-yearly",
+          "name": "Individual",
+          "cycle": "yearly",
+          "prices": {
+            "web": 539.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.deezer.com/tr/offers"
+        },
+        {
+          "id": "deezer-duo",
+          "name": "Duo",
+          "cycle": "monthly",
+          "prices": {
+            "web": 79.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.deezer.com/tr/offers"
+        },
+        {
+          "id": "deezer-family",
+          "name": "Family",
+          "cycle": "monthly",
+          "prices": {
+            "web": 99.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.deezer.com/tr/offers"
+        }
+      ]
+    },
+    {
+      "id": "fizy",
+      "name": "fizy",
+      "category": "music",
+      "plans": [
+        {
+          "id": "fizy-premium-plus",
+          "name": "Premium+",
+          "cycle": "monthly",
+          "prices": {
+            "web": 149.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://fizy.com/neden-premium/"
+        }
+      ]
+    },
+    {
+      "id": "storytel",
+      "name": "Storytel",
+      "category": "music",
+      "plans": [
+        {
+          "id": "storytel-individual",
+          "name": "Unlimited",
+          "cycle": "monthly",
+          "prices": {
+            "web": 329.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.storytel.com/tr"
+        },
+        {
+          "id": "storytel-individual-yearly",
+          "name": "Unlimited",
+          "cycle": "yearly",
+          "prices": {
+            "web": 1979.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.storytel.com/tr"
+        },
+        {
+          "id": "storytel-family",
+          "name": "Family (2 accounts)",
+          "cycle": "monthly",
+          "prices": {
+            "web": 499.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.storytel.com/tr"
+        },
+        {
+          "id": "storytel-student",
+          "name": "Student",
+          "cycle": "monthly",
+          "prices": {
+            "web": 164.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.storytel.com/tr"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "ai",
+      "aliases": [
+        "OpenAI",
+        "ChatGPT Plus"
+      ],
+      "plans": []
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "ai",
+      "aliases": [
+        "Claude Pro",
+        "Anthropic"
+      ],
+      "plans": [
+        {
+          "id": "claude-pro",
+          "name": "Pro",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id6473753684"
+        },
+        {
+          "id": "claude-pro-yearly",
+          "name": "Pro",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 11999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id6473753684"
+        },
+        {
+          "id": "claude-max",
+          "name": "Max",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 6999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id6473753684"
+        }
+      ]
+    },
+    {
+      "id": "google-one",
+      "name": "Google One",
+      "category": "cloud",
+      "aliases": [
+        "Google Gemini",
+        "Gemini",
+        "Google AI Pro",
+        "Google AI Plus"
+      ],
+      "plans": [
+        {
+          "id": "google-one-100gb",
+          "name": "100 GB",
+          "cycle": "monthly",
+          "prices": {
+            "web": 84.99,
+            "appStore": 84.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://one.google.com/about/plans?hl=tr&gl=TR"
+        },
+        {
+          "id": "google-one-100gb-yearly",
+          "name": "100 GB",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 839.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1451784328"
+        },
+        {
+          "id": "google-ai-plus",
+          "name": "AI Plus (2 TB)",
+          "cycle": "monthly",
+          "prices": {
+            "web": 359.99,
+            "appStore": 499.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://one.google.com/about/plans?hl=tr&gl=TR"
+        },
+        {
+          "id": "google-ai-pro",
+          "name": "AI Pro (5 TB)",
+          "cycle": "monthly",
+          "prices": {
+            "web": 869.99,
+            "appStore": 999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://one.google.com/about/plans?hl=tr&gl=TR"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "category": "other",
+      "aliases": [
+        "Office 365"
+      ],
+      "plans": [
+        {
+          "id": "m365-personal",
+          "name": "Personal",
+          "cycle": "monthly",
+          "prices": {
+            "web": 329.99,
+            "appStore": 329.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "id": "m365-personal-yearly",
+          "name": "Personal",
+          "cycle": "yearly",
+          "prices": {
+            "web": 3299.99,
+            "appStore": 3299.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "id": "m365-family",
+          "name": "Family",
+          "cycle": "monthly",
+          "prices": {
+            "web": 409.99,
+            "appStore": 409.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "id": "m365-family-yearly",
+          "name": "Family",
+          "cycle": "yearly",
+          "prices": {
+            "web": 4099.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "id": "m365-premium",
+          "name": "Premium",
+          "cycle": "monthly",
+          "prices": {
+            "web": 719.99,
+            "appStore": 719.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "id": "m365-premium-yearly",
+          "name": "Premium",
+          "cycle": "yearly",
+          "prices": {
+            "web": 7199.99,
+            "appStore": 7199.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products"
+        }
+      ]
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "category": "other",
+      "plans": [
+        {
+          "id": "capcut-standard",
+          "name": "Standard",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 199.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1500855883"
+        },
+        {
+          "id": "capcut-standard-yearly",
+          "name": "Standard",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 1199.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1500855883"
+        },
+        {
+          "id": "capcut-pro",
+          "name": "Pro",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 399.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1500855883"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "other",
+      "plans": [
+        {
+          "id": "canva-pro",
+          "name": "Pro",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 239.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id897446215"
+        },
+        {
+          "id": "canva-pro-yearly",
+          "name": "Pro",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 1919.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id897446215"
+        },
+        {
+          "id": "canva-business",
+          "name": "Business",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 339.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id897446215"
+        },
+        {
+          "id": "canva-business-yearly",
+          "name": "Business",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 3399.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id897446215"
+        }
+      ]
+    },
+    {
+      "id": "adobe-express",
+      "name": "Adobe Express",
+      "category": "other",
+      "plans": [
+        {
+          "id": "adobe-express-premium",
+          "name": "Premium",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 97.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1051937863"
+        },
+        {
+          "id": "adobe-express-premium-yearly",
+          "name": "Premium",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 949.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1051937863"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "other",
+      "plans": [
+        {
+          "id": "notion-plus",
+          "name": "Plus",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 499.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1232780281"
+        },
+        {
+          "id": "notion-plus-yearly",
+          "name": "Plus",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 4999.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id1232780281"
+        }
+      ]
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "category": "cloud",
+      "plans": [
+        {
+          "id": "dropbox-plus",
+          "name": "Plus",
+          "cycle": "monthly",
+          "prices": {
+            "appStore": 79.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id327630330"
+        },
+        {
+          "id": "dropbox-plus-yearly",
+          "name": "Plus",
+          "cycle": "yearly",
+          "prices": {
+            "appStore": 799.99
+          },
+          "verifiedAt": "2026-12-12",
+          "sourceUrl": "https://apps.apple.com/tr/app/id327630330"
         }
       ]
     }
@@ -388,7 +1036,214 @@
       "name": "Ziraat Katılım"
     }
   ],
-  "campaigns": [],
+  "campaigns": [
+    {
+      "id": "enpara-netflix-spotify-youtube-2026",
+      "bankId": "enpara",
+      "serviceIds": [
+        "netflix",
+        "spotify",
+        "youtube-premium"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 50,
+      "monthlyCap": 150,
+      "totalCap": 1650,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "sourceUrl": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+      "conditions": [
+        "Yalnız Enpara Kredi Kartı; kayıt gerekmez.",
+        "Harcama yaptığın ay Ayın Enparalısı olman gerekir.",
+        "App Store, Google Play ve operatör faturasıyla ödemeler sayılmaz; YouTube yalnız kendi sitesinden.",
+        "İade sonraki ayın 7'sinde hesabına yatar."
+      ]
+    },
+    {
+      "id": "enpara-chatgpt-gemini-2026",
+      "bankId": "enpara",
+      "serviceIds": [
+        "chatgpt",
+        "google-one"
+      ],
+      "channels": [
+        "web",
+        "appStore",
+        "googlePlay"
+      ],
+      "cashbackPercent": 50,
+      "monthlyCap": 250,
+      "totalCap": 2750,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "sourceUrl": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+      "conditions": [
+        "Enpara Kredi Kartı ya da Encard; App Store ve Google Play ödemeleri de sayılır.",
+        "Yalnız ChatGPT ve Gemini (Google AI) üyelikleri.",
+        "Harcama yaptığın ay Ayın Enparalısı olman gerekir."
+      ]
+    },
+    {
+      "id": "vakifbank-dijital-2026-12",
+      "bankId": "vakifbank",
+      "serviceIds": [
+        "netflix",
+        "hbo-max",
+        "youtube-premium",
+        "amazon-prime",
+        "gain",
+        "spotify",
+        "fizy",
+        "tod"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 25,
+      "monthlyCap": 50,
+      "totalCap": 200,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "sourceUrl": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
+      "conditions": [
+        "Önce VakıfBank Mobil > Kartınla Kazan'dan katıl.",
+        "Worldpuan olarak; işlem başına en fazla 50 TL.",
+        "Like Card, Kampüs, ticari kartlar ve Bankomat hariç."
+      ]
+    },
+    {
+      "id": "qnb-dijital-2026-12",
+      "bankId": "qnb",
+      "serviceIds": [
+        "netflix",
+        "youtube-premium",
+        "spotify",
+        "amazon-prime",
+        "disney-plus",
+        "hbo-max",
+        "mubi",
+        "gain"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 20,
+      "totalCap": 200,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "sourceUrl": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-kartinizla-dijital-platform-harcamalarina-20-indirim-firsati-43807",
+      "conditions": [
+        "Harcamadan önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl.",
+        "Müşteri başına bir kez; ParaPuan ile ödemeler hariç."
+      ]
+    },
+    {
+      "id": "on-dijital-2026",
+      "bankId": "on",
+      "serviceIds": [
+        "amazon-prime",
+        "netflix",
+        "hbo-max",
+        "youtube-premium",
+        "spotify",
+        "gain",
+        "disney-plus",
+        "tod",
+        "mubi"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 50,
+      "monthlyCap": 250,
+      "totalCap": 2000,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "sourceUrl": "https://on.com.tr/dijital-uyeliklerde-50-iade-onda",
+      "conditions": [
+        "ON Dijital'de Hemen Katıl'a bas.",
+        "ON kredi kartı ya da banka kartı; ödeme platformun kendi sitesinden."
+      ]
+    },
+    {
+      "id": "akbank-universiteli-2026",
+      "bankId": "akbank",
+      "serviceIds": [
+        "netflix",
+        "spotify",
+        "youtube-premium",
+        "disney-plus",
+        "gain"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 50,
+      "monthlyCap": 100,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "limitedAudience": true,
+      "sourceUrl": "https://www.akbank.com/kampanyalar/dijital-platform-kampanyasi",
+      "conditions": [
+        "Yalnız Üniversiteli Akbanklı (18-26 yaş) öğrenciler.",
+        "Uygulama mağazalarından ödemeler sayılmaz."
+      ]
+    },
+    {
+      "id": "maximum-genc-2026-12",
+      "bankId": "isbank",
+      "serviceIds": [
+        "amazon-prime",
+        "disney-plus",
+        "netflix",
+        "spotify",
+        "youtube-premium",
+        "hbo-max",
+        "gain",
+        "fizy"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 50,
+      "totalCap": 100,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "limitedAudience": true,
+      "sourceUrl": "https://www.maximumgenc.com.tr/dijital-platform-uyeliklerinde-50-maxipuan-kazan",
+      "conditions": [
+        "Yalnız Maximum Genç kart.",
+        "İşCep ya da Maximum Mobil'den KATIL; 50 TL ve üzeri ödemeler, MaxiPuan olarak."
+      ]
+    },
+    {
+      "id": "ziraat-genc-2026-12",
+      "bankId": "ziraat",
+      "serviceIds": [
+        "netflix",
+        "youtube-premium",
+        "spotify",
+        "amazon-prime",
+        "disney-plus",
+        "gain"
+      ],
+      "channels": [
+        "web"
+      ],
+      "cashbackPercent": 50,
+      "totalCap": 500,
+      "validUntil": "2026-12-31",
+      "verifiedAt": "2026-12-12",
+      "limitedAudience": true,
+      "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
+      "conditions": [
+        "Yalnız Bankkart Genç kredi kartı.",
+        "İşlemden önce Bankkart Mobil'den katıl; Jest Lira olarak."
+      ]
+    }
+  ],
   "operatorBundles": [
     {
       "id": "turkcell-one-star",
